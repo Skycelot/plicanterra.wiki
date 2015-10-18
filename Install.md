@@ -1,4 +1,3 @@
-### Platform
 JRE 1.8, Java 7 EE application server, SQL server.<br/>
 Security login module implemeted only for Wildfly.<br/>
 Database dialect implemented only for Postgres.<br/>
