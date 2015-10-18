@@ -8,5 +8,5 @@ The system operates with two schemas: metadata schema (contains object definitio
 ### Architecture
 * Metamodel module - loads object definitions, reflects metadata definitions on data schema.
 * CRUD module - persistence api for actual object data.
-* Security module - restricts data access based on roles.
+* Security module - restricts data access based on role model.
 * Client web interface with REST api - user interface.
