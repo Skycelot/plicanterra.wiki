@@ -6,7 +6,7 @@ The system operates with definable objects. Every object consists of attributes 
 The system operates with two schemas: metadata schema (contains object definitions and restrictions) and data schema (contains actual object data).
 
 ### Architecture
-![entity diagram](https://github.com/Skycelot/plicanterra/blob/master/Plicanterra.png)
+![entity diagram](https://github.com/Skycelot/plicanterra/blob/master/metadata_entity_diagram.png)
 
 ### Structure
 * Metamodel module - loads object definitions, reflects metadata definitions on data schema.
